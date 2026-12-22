@@ -1,0 +1,3 @@
+# Design preview: kept out of search engines. The live site keeps its own robots.txt.
+User-agent: *
+Disallow: /
